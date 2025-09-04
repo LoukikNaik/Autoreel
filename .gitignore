@@ -1,0 +1,14 @@
+/out
+.env
+.venv
+*__pycache__*
+/Autoreel.egg-info
+/dist
+/build
+/env
+/venv
+/out
+/Autoreel.egg-info
+/dist
+/build
+script1.py

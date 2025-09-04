@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["autoreel*"]
+exclude = ["out*"]
+
+[project]
+name = "Autoreel"
+version = "0.1.0"
+description = "LangGraph multi-agent pipeline to generate 1-minute reels (script → TTS → images → video)"
+authors = [
+  { name="Loukik Naik", email="loukik@example.com" }
+]
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = [
+  "openai>=1.0.0",
+  "moviepy==1.0.3",
+  "python-dotenv>=1.0.0",
+  "langgraph>=0.0.50"
+]
+
+[project.urls]
+Homepage = "https://github.com/yourusername/reelgen"
